@@ -2,7 +2,7 @@
 
 1. [How to contribute](https://github.com/ioniodi/sitegr/wiki/Contributors-guide)
 
-2. [Workflow](https://github.com/ioniodi/sitegr/wiki/Workflow)
+2. [Workflow](https://github.com/elias2500/sitegr/wiki/Workflow)
 
 3. [Αρχιτεκτονική](https://github.com/ioniodi/sitegr/wiki/Architecture)
 
